@@ -1,0 +1,15 @@
+/* One continuous page gradient with soft blue light circles */
+html,body{background:#082d6d}
+.site-main{position:relative;isolation:isolate;background:radial-gradient(circle at 8% 12%,#69ddff70 0 1.2%,transparent 13%),radial-gradient(circle at 88% 19%,#63d8ff55 0 1%,transparent 12%),radial-gradient(circle at 24% 42%,#9aeaff42 0 .8%,transparent 10%),radial-gradient(circle at 78% 58%,#58d8ff55 0 1.3%,transparent 15%),radial-gradient(circle at 12% 78%,#a6f0ff45 0 1%,transparent 12%),radial-gradient(circle at 92% 90%,#4bc9ff65 0 1.2%,transparent 14%),linear-gradient(135deg,#082d6d 0%,#0b58ad 38%,#0b77c9 70%,#16a9de 100%);background-attachment:fixed;overflow:hidden}
+.site-main:before,.site-main:after{content:'';position:absolute;border-radius:50%;pointer-events:none;z-index:-1;filter:blur(3px)}
+.site-main:before{width:420px;height:420px;left:-180px;top:20%;background:radial-gradient(circle,#7ce5ff55 0,#249ee622 38%,transparent 72%)}
+.site-main:after{width:520px;height:520px;right:-260px;top:52%;background:radial-gradient(circle,#71ddff55 0,#247ce622 42%,transparent 72%)}
+.site-main .stats-strip,.site-main .news-reference,.site-main .search-strip,.site-main .jama-card,.site-main .impact{background:transparent}
+.site-main .brand-news-wrapper{background:transparent}
+.site-main .info-cards{background:transparent}
+.site-main .company-feature{background:linear-gradient(115deg,#5e2bb5cc 0%,#1a48a4cc 38%,#0b64c5dd 72%,#16aee5dd 100%)}
+.site-main .brands-feature{background:linear-gradient(115deg,#eef8fffa 0%,#e9f7fff5 50%,#aeeeffd9 100%)}
+.site-main .news-reference article,.site-main .info-cards article{background:#ffffff1c;border-color:#9fe8ff88;backdrop-filter:blur(10px)}
+.site-main .news-reference article h3,.site-main .news-reference article p,.site-main .info-cards h3,.site-main .info-cards p{color:#fff}
+.site-main .news-reference>h2{color:#fff}
+@media(max-width:800px){.site-main{background-attachment:scroll}.site-main:before{width:260px;height:260px}.site-main:after{width:320px;height:320px}}
